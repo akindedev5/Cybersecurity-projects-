@@ -12,8 +12,9 @@ This repository documents my practical projects spanning network security, SOC o
 | :--- | :--- | :--- | :---: |
 | **Automated Network Port Scanner** | Networking & Ethical Hacking | Python, `socket` library, TCP Handshakes, Reconnaissance | [View Project ➡️](./scanner.py) |
 | **Enterprise Risk Assessment Register** | GRC (Governance, Risk, & Compliance) | NIST SP 800-30, Risk Mitigation, Control Mapping, Threat Modeling | [View Project ➡️](./GRC_Risk_Register.md) |
-
 | **Password Strength Checker** | Authentication & Identity Security | Python Strings, List Membership, Input Validation | [View Project ➡️](./password_checker.py) |
+| **Failed Login Log Analyzer** | SOC Operations & Threat Detection | Python File I/O, Dictionaries, Log Parsing | [View Project ➡️](./log_analyzer.py) |
+
 
 
 ---
